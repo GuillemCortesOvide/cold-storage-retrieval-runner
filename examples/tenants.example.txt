@@ -1,0 +1,7 @@
+# One tenant id per line. Blank lines and # comments are ignored.
+# Ids here are placeholders; use whatever identifier your manifests are named by.
+
+tenant-alpha
+tenant-bravo
+tenant-charlie      # partial restore, retry after the window reopens
+# tenant-delta      # skipped for now

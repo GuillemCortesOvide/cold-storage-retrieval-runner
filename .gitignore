@@ -1,0 +1,14 @@
+# Local configuration, contains your paths and retrieval command
+config.sh
+
+# Runtime output, never commit
+logs/
+data/
+*.log
+*.csv
+!examples/*.csv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
